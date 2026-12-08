@@ -7,8 +7,9 @@ fn main() {
 fn sort(arr: &mut Vec<i32>) {
     for i in 1..arr.len() {
         let key = arr[i];
-
+        // println!("{}", arr[i]);
         let mut j: i32 = (i - 1) as i32;
+        println!("{}", i);
 
         while j >= 0 && arr[j as usize] > key {
             arr[(j + 1) as usize] = arr[j as usize];
